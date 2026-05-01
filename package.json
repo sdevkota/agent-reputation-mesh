@@ -1,0 +1,30 @@
+{
+  "name": "@open-ai-civic/agent-reputation-mesh",
+  "version": "1.0.0",
+  "description": "Portable reputation and behavior receipts for agent-to-agent ecosystems. As agents transact and delegate, they need more than API keys: they need auditable identity, behavior history, and scoped trust signals.",
+  "license": "MIT",
+  "private": false,
+  "bin": {
+    "agent-reputation-mesh": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node test/smoke.js"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "open-source",
+    "governance",
+    "safety",
+    "agent-reputation-mesh"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/agent-reputation-mesh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/agent-reputation-mesh/issues"
+  },
+  "homepage": "https://YOUR_GITHUB_USERNAME.github.io/agent-reputation-mesh/"
+}

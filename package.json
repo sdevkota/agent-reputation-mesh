@@ -21,10 +21,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/agent-reputation-mesh.git"
+    "url": "https://github.com/sdevkota/agent-reputation-mesh.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/agent-reputation-mesh/issues"
+    "url": "https://github.com/sdevkota/agent-reputation-mesh/issues"
   },
-  "homepage": "https://YOUR_GITHUB_USERNAME.github.io/agent-reputation-mesh/"
+  "homepage": "https://sdevkota.github.io/agent-reputation-mesh/"
 }
